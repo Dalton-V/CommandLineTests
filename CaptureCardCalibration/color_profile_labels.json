@@ -46,5 +46,8 @@
   ],
   "Mac-Mirabox-GreenShift": [
     {"up": "Switch2/Gin-mac-Mirabox-Up.png", "down": "Switch2/Gin-mac-Mirabox-Down.png"}
+  ],
+  "Win-Mirabox-Dark": [
+    {"up": "Switch1/lgpawn-Win-Mirabox-Up.png", "down": "Switch1/lgpawn-Win-Mirabox-Down.png"}
   ]
 }
