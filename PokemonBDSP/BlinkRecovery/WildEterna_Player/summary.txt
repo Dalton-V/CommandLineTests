@@ -1,0 +1,11 @@
+outcome=solved
+reason=
+humanoids=10
+period_seconds=1.019600
+origin_epoch_ms=1797005976402
+labels=Player
+search_boxes=Player:0.4811,0.4628,0.0204,0.0417
+thresholds=0.23021
+slots=0
+state_kind=solved
+state=07e44e2a,3b3e6f79,81ee5f3d,aa73feea

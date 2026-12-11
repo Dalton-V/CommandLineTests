@@ -1,0 +1,11 @@
+outcome=solved
+reason=
+humanoids=2
+period_seconds=1.017000
+origin_epoch_ms=1797003918330
+labels=Player,Rival
+search_boxes=Player:0.5026,0.4472,0.0240,0.0426;Rival:0.5521,0.4519,0.0214,0.0389
+thresholds=0.26894,0.21745
+slots=1,0
+state_kind=solved
+state=29e52446,d3598098,20c38ad4,d5d8ec99
