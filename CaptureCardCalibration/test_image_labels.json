@@ -906,6 +906,8 @@
   "PokemonSV/BoxPokemonInfoDetector/Magnemite_False_3.png": "Unknown",
   "PokemonSV/BoxPokemonInfoDetector/Salamence_False_2.png": "Unknown",
   "PokemonSV/BoxPokemonInfoDetector/Tauros_False_1.png": "Unknown",
+  "PokemonSV/DestinationMarkerDetector/arrived-destination-lgpawn-dark-1.png": "Win-Mirabox-Dark",
+  "PokemonSV/DestinationMarkerDetector/arrived-destination-lgpawn-dark-2.png": "Win-Mirabox-Dark",
   "PokemonSV/DialogBoxDetector/French_True.png": "Win-Shadowcast",
   "PokemonSV/ESPPressedEmotionDetector/ESPPressedEmotionDetector_False.png": "Win-Elgato",
   "PokemonSV/ESPPressedEmotionDetector/ESPPressedEmotionDetector_True.png": "Win-Elgato",
