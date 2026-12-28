@@ -17,7 +17,8 @@
     {"up": "Switch1/Dolphin-Win-CheapCard-Up.png", "down": "Switch1/Dolphin-Win-CheapCard-Down.png"},
     {"up": "Switch2/Fye-Win-CheapCard-Up.png", "down": "Switch2/Fye-Win-CheapCard-Down.png"},
     {"up": "Switch2/jw-Win-CheapCard-Up.png", "down": "Switch2/jw-Win-CheapCard-Down.png"},
-    {"up": "Switch1/Butters-Win-Acer-Passthrough-Switch1v2-Up.png", "down": "Switch1/Butters-Win-Acer-Passthrough-Switch1v2-Down.png"}
+    {"up": "Switch1/Butters-Win-Acer-Passthrough-Switch1v2-Up.png", "down": "Switch1/Butters-Win-Acer-Passthrough-Switch1v2-Down.png"},
+    {"up": "Switch2/RidoKilos-Win-UGREEN-Up.png", "down": "Switch2/RidoKilos-Win-UGREEN-Down.png"}
   ],
   "Win-CheapCard-HighContrast": [
     {"up": "Switch1/Fye-Win-CheapCard-Up.png", "down": "Switch1/Fye-Win-CheapCard-Down.png"}
