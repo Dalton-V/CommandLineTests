@@ -3,6 +3,13 @@
 Unit test files for the codebase [Arduino-Source](https://github.com/PokemonAutomation/Arduino-Source)
 and the Pokémon automation PC program `SerialPrograms` built by it.
 
+## Versions
+
+Each release has a Git tag such as `v1.2.0`. Arduino-Source CI follows the newest
+stable tag in one major version. To reproduce a run locally, check out the tag
+shown in its **Resolve CommandLineTests version** step. See the
+[release rules](CONTRIBUTING.md#versioning) before changing existing fixtures.
+
 ## Layout
 
 Top-level folders are grouped by game or library folders in the codebase, and the next level down is
