@@ -1,0 +1,43 @@
+name: Version test fixtures
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Compare trees and calibration JSON without downloading the screenshots.
+          fetch-depth: 0
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - name: Test version rules
+        run: python3 -m unittest discover -s .github/scripts
+      - name: Preview release tag
+        run: python3 .github/scripts/fixture_versions.py
+
+  publish:
+    if: github.repository == 'PokemonAutomation/CommandLineTests' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: version-test-fixtures
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Queued runs may start out of order. Always release the current main.
+          ref: main
+          fetch-depth: 0
+          sparse-checkout: .github/scripts
+      - name: Tag the latest unreleased changes
+        run: python3 .github/scripts/fixture_versions.py --publish
