@@ -11,7 +11,8 @@
     {"up": "Switch1/jw-Win-CheapCard-Up.png", "down": "Switch1/jw-Win-CheapCard-Down.png"},
     {"up": "Switch2/Astro-Win-CheapCard-Up.png", "down": "Switch2/Astro-Win-CheapCard-Down.png"},
     {"up": "Switch1/Butters-Win-Generic-Switch1v1-Up.png", "down": "Switch1/Butters-Win-Generic-Switch1v1-Down.png"},
-    {"up": "Switch1/Dolphin-Win-CheapOLED-Up.png", "down": "Switch1/Dolphin-Win-CheapOLED-Down.png"}
+    {"up": "Switch1/Dolphin-Win-CheapOLED-Up.png", "down": "Switch1/Dolphin-Win-CheapOLED-Down.png"},
+    {"up": "Switch2/thewhitewolfking-Win-CheapCard-Up.png", "down": "Switch2/thewhitewolfking-Win-CheapCard-Down.png"}
   ],
   "Win-CheapCard-GreenShift": [
     {"up": "Switch1/Dolphin-Win-CheapCard-Up.png", "down": "Switch1/Dolphin-Win-CheapCard-Down.png"},
