@@ -51,5 +51,8 @@
   ],
   "Win-Mirabox-Dark": [
     {"up": "Switch1/lgpawn-Win-Mirabox-Up.png", "down": "Switch1/lgpawn-Win-Mirabox-Down.png"}
+  ],
+  "Switch1-RareOne-Win-HD60Pro": [
+    {"up": "Switch1/RareOne-Win-HD60Pro-Up.png", "down": "Switch1/RareOne-Win-HD60Pro-Down.png"}
   ]
 }
