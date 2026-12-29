@@ -1440,5 +1440,11 @@
   "PokemonSwSh/YCommMenuDetector/MyPin_Qt5_True.jpg": "Win-MYPIN",
   "PokemonSwSh/YCommMenuDetector/MyPin_Qt6_True.jpg": "Win-MYPIN",
   "PokemonSwSh/YCommMenuDetector/NoBrand_Qt6_True.jpg": "Win-CheapCard",
-  "PokemonSwSh/YCommMenuDetector/ShadowCast_Qt6_True.jpg": "Win-Shadowcast"
+  "PokemonSwSh/YCommMenuDetector/ShadowCast_Qt6_True.jpg": "Win-Shadowcast",
+  "PokemonFRLG/SlotReelReader/jackpot_reel1.png": "Win-CheapCard-GreenShift",
+  "PokemonFRLG/SlotReelReader/jackpot_reel2.png": "Win-CheapCard-GreenShift",
+  "PokemonFRLG/SlotReelReader/jackpot_reel3.png": "Win-CheapCard-GreenShift",
+  "PokemonFRLG/SlotReelReader/loss_reel1.png": "Win-CheapCard-GreenShift",
+  "PokemonFRLG/SlotReelReader/loss_reel2.png": "Win-CheapCard-GreenShift",
+  "PokemonFRLG/SlotReelReader/loss_reel3.png": "Win-CheapCard-GreenShift"
 }
